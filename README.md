@@ -1,56 +1,82 @@
-# Pokémon Edición Oro HeartGold — Adaptación al Español Latinoamericano (NDS)
+# Pokémon HeartGold — Español Latinoamericano (Neutro / Vanilla)
 
-Proyecto comunitario sin fines de lucro que adapta los textos de **Pokémon Edición Oro Heart Gold (Spain)** al **español latinoamericano**, eliminando modismos de España, unificando nombres con el doblaje clásico de Hispanoamérica y cuidando el formato de pantalla para consola real.
+<p align="center">
+  <a href="#español">🇪🇸 Español</a> •
+  <a href="#english">🇺🇸 English</a>
+</p>
 
-> **Filosofía del proyecto:** Este parche es **únicamente una traducción/adaptación de texto**. **No** incluye modificaciones en el *gameplay*, balanceo, dificultad, eventos, gráficos ni correcciones de *bugs* de la versión original. Está pensado para revivir la aventura nostálgica de la forma más fiel y tradicional posible, pero con el español con el que crecimos en Hispanoamérica.
-
----
-
-## Resumen de cambios
-
-- **Movimientos y descripciones:** Adaptación de nombres de ataques al español latinoamericano y al doblaje clásico, sincronizados entre menús y combates dentro del límite de caracteres de Nintendo DS, junto con la depuración de descripciones y corrección de duplicados.
-- **Objetos y descripciones:** Separación natural de nombres, eliminación de modismos peninsulares, sincronización de plurales y revisión de descripciones (concordancia de género, corrección de textos erróneos y unificación de tipos de movimientos.
-- **Personajes principales y entrenadores:** Unificación de los personajes principales a sus nombres usados en Hispanoamérica a lo largo de toda la aventura.
-- **Lugares y coherencia en diálogos:** Eliminación de palabras fusionadas y nombres peninsulares en el mapa, sincronizando también todas sus menciones en diálogos de NPC y descripciones.
-- **Diálogos de NPC, estilo narrativo y formato en pantalla:** Pulido narrativo para evitar tonos excesivamente formales, modismos de España, calcos de hiperbatón del inglés y pasivas literales. Se adaptó el estilo de escritura a un español latinoamericano neutro, acercándose más a la obra original japonesa. Además de la reparación de saltos de línea y reajuste de diálogos largos para evitar cortes de texto en la pantalla de Nintendo DS.
+<p align="center">
+  <img src="captura1.png" alt="Captura 1" width="180" />
+  <img src="captura2.png" alt="Captura 2" width="180" />
+  <img src="captura3.png" alt="Captura 3" width="180" />
+  <img src="captura4.png" alt="Captura 4" width="180" />
+</p>
 
 ---
 
-## ROM base requerida
+<a id="español"></a>
+## 🇪🇸 Español
 
-Este parche está diseñado exclusivamente para aplicarse sobre una copia limpia verificada por **No-Intro** de:
+**Pokémon Edición Oro HeartGold — Español Latinoamericano** es una adaptación independiente al **español latinoamericano neutro** para Nintendo DS, pensada como una experiencia **100 % tradicional (vanilla)** que conserva intacta la aventura clásica sin modificar el gameplay, la dificultad ni los eventos originales.
 
-- **Título:** `Pokemon - Edicion Oro HeartGold (Spain).nds` (ID: `IPKS`)
-- **CRC32:** `0E3670CD`
-- **MD5:** `B101936AD60A33E3C06B72C6EA15A99A`
-- **SHA-1:** `237CC2E34E51DC291EB61238B8E75F9E78BA1285`
-- **SHA-256:** `C1C6ECFBB602CC7676B277E1C533A1EF0D80AF238FCA237E6D34AD83D230660A`
+### ✨ Características principales
+- **Experiencia 100 % Vanilla:** Traducción y localización enfocada exclusivamente en textos, sin cambios de balance, dificultad ni contenido jugable.
+- **Español latinoamericano neutro:** Adapta expresiones del español de España, nombres fusionados y traducciones literales del inglés a un español natural y cotidiano para toda Latinoamérica, sin depender de modismos de un solo país.
+- **Consistencia total entre archivos:** Personajes principales, lugares, movimientos, objetos, tipos y nombres de entrenadores (incluidos los contactos del Pokégear) unificados en menús, descripciones, diálogos y textos de combate.
+- **Combate e interfaz pulidos:** Mensajes de combate y estados alterados redactados de forma natural, nombres completos de estadísticas sin abreviaturas, etiquetas de interfaz en mayúsculas limpias y títulos de entrenadores corregidos.
+- **Optimizado para consola real:** Auditoría de saltos de línea según el ancho proporcional de la fuente de Nintendo DS para evitar textos cortados en los bordes.
 
-*(En Windows PowerShell puedes comprobar tu copia con `Get-FileHash "ruta\a\tu_rom.nds" -Algorithm SHA1`.)*
+### 📦 ROM base requerida
+Este parche debe aplicarse sobre una copia limpia (**No-Intro**) de **Pokémon - Edición Oro HeartGold (Spain) (`IPKS`)**:
+
+| Dato | Valor |
+| :--- | :--- |
+| **ROM** | `Pokemon - Edicion Oro HeartGold (Spain).nds` |
+| **CRC32** | `0E3670CD` |
+| **MD5** | `B101936AD60A33E3C06B72C6EA15A99A` |
+| **SHA-1** | `237CC2E34E51DC291EB61238B8E75F9E78BA1285` |
+
+### 🛠️ Cómo aplicar el parche
+1. Descarga la última versión desde la sección [**Releases**](https://github.com/beringer90/pokemon-heartgold-es-latam/releases) y descomprime el archivo `.zip`.
+2. Abre [**Delta Patcher**](https://github.com/marco-calautti/DeltaPatcher/releases) (PC) o [**RomPatcher.js**](https://www.marcrobledo.com/RomPatcher.js/) (navegador).
+3. Selecciona tu ROM limpia de **Pokémon HeartGold (Spain)** como archivo original.
+4. Selecciona el archivo `.xdelta` del parche y aplica el parcheo.
+
+### ⚠️ Aviso legal
+Este repositorio **no contiene ni distribuye archivos ROM**. Solo se proporciona el parche de traducción (`.xdelta`) para ser aplicado sobre una copia legal obtenida por el usuario.
 
 ---
 
-## Cómo aplicar el parche
+<a id="english"></a>
+## 🇺🇸 English
 
-### Opción 1: Desde el navegador (PC, Android, iOS — sin instalar programas)
-1. Descarga el archivo .zip `.xdelta` más reciente desde la sección **Releases**.
-2. Abre [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
-3. En **ROM file**, selecciona tu copia limpia de `Pokemon - Edicion Oro HeartGold (Spain).nds` (verifica que muestre CRC32 `0E3670CD`).
-4. En **Patch file**, selecciona el archivo `.xdelta` descargado.
-5. Haz clic en **Apply patch** y guarda el archivo resultante.
+**Pokémon HeartGold — Latin American Spanish** is an independent, **neutral Latin American Spanish** localization for Nintendo DS, crafted as a **pure vanilla experience** that preserves the classic, nostalgic adventure with zero gameplay, difficulty, event, or balance modifications.
 
-### Opción 2: En PC con Delta Patcher (Windows / Linux / macOS)
-1. Descarga [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases).
-2. En **Original file**, selecciona tu copia limpia de España.
-3. En **XDelta patch**, selecciona el archivo `.xdelta`.
-4. Haz clic en **Apply patch**.
+### ✨ Key Features
+- **Pure Vanilla Experience:** Strictly a text localization with no gameplay, balance, difficulty, or event changes.
+- **Neutral Pan-Latin American Spanish:** Adapts Castilian/European Spanish expressions, fused place/item names, and literal English phrasing into natural, everyday Latin American Spanish without relying on country-specific slang.
+- **Full Cross-Archive Consistency:** Main characters, locations, moves, items, types, and generic trainer nicknames (including Pokégear contacts) are fully synchronized across menus, battle logs, descriptions, and NPC dialogues.
+- **Battle & UI Polish:** Natural status condition and battle messages, full non-abbreviated battle stat names, clean uppercase UI labels, and corrected trainer battle titles.
+- **Real-Hardware Line Wrapping:** Audited against the proportional NDS font widths to prevent right-edge text clipping on actual Nintendo DS hardware.
 
----
+### 📦 Required Base ROM
+Apply this patch to a clean, unmodified (**No-Intro**) copy of **Pokémon - Edición Oro HeartGold (Spain) (`IPKS`)**:
 
-## Aviso legal / Disclaimer
+| Field | Value |
+| :--- | :--- |
+| **ROM** | `Pokemon - Edicion Oro HeartGold (Spain).nds` |
+| **CRC32** | `0E3670CD` |
+| **MD5** | `B101936AD60A33E3C06B72C6EA15A99A` |
+| **SHA-1** | `237CC2E34E51DC291EB61238B8E75F9E78BA1285` |
 
-- Este es un **proyecto de traducción hecho por fans, completamente gratuito y sin fines de lucro**, creado con fines educativos, culturales y de accesibilidad lingüística para jugadores de Hispanoamérica.
-- **No fomentamos ni promovemos la piratería.** Este repositorio **NO contiene, aloja ni enlaza** a ROMs, archivos `.nds`, BIOS, emuladores ni ningún contenido protegido por derechos de autor.
+### 🛠️ How to Patch
+1. Download the latest release from the [**Releases**](https://github.com/beringer90/pokemon-heartgold-es-latam/releases) page and extract the `.zip` archive.
+2. Open [**Delta Patcher**](https://github.com/marco-calautti/DeltaPatcher/releases) (desktop) or [**RomPatcher.js**](https://www.marcrobledo.com/RomPatcher.js/) (web browser).
+3. Select your clean **Pokémon HeartGold (Spain)** ROM as the original file.
+4. Select the `.xdelta` patch file and apply the patch.
+
+### ⚠️ Disclaimer
+This repository **does not host or distribute any ROM files**. It only provides a patch file (`.xdelta`) intended to be applied to a legally obtained backup of the original game., emuladores ni ningún contenido protegido por derechos de autor.
 - El archivo `.xdelta` distribuido en este proyecto contiene únicamente las diferencias binarias de los textos traducidos y **no funciona por sí solo**; requiere que el usuario disponga de un volcado (*dump*) legal obtenido de su propio cartucho original.
 - **Pokémon**, **Pokémon HeartGold**, **Nintendo DS** y todos los nombres, personajes y marcas relacionadas son propiedad registrada de **Nintendo**, **Game Freak**, **Creatures Inc.** y **The Pokémon Company**. Este proyecto no está afiliado, patrocinado ni respaldado por ninguna de dichas compañías.
 - Si eres titular de derechos de autor y consideras que algún material de este repositorio vulnera tus derechos, por favor abre un *issue* o contáctame para atender y retirar el contenido de inmediato.
