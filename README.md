@@ -43,7 +43,7 @@ Este parche debe aplicarse sobre una copia limpia (**No-Intro**) de **Pokémon -
 4. Selecciona el archivo `.xdelta` del parche y aplica el parcheo.
 
 ### ⚠️ Aviso legal
-Este repositorio **no contiene ni distribuye archivos ROM**. Solo se proporciona el parche de traducción (`.xdelta`) para ser aplicado sobre una copia legal obtenida por el usuario.
+Este proyecto no contiene ni distribuye archivos ROM ni material con derechos de autor. Únicamente se ofrece un archivo de parche (`.xdelta`) creado para aplicarse sobre una copia legal del juego original.
 
 ---
 
@@ -76,7 +76,4 @@ Apply this patch to a clean, unmodified (**No-Intro**) copy of **Pokémon - Edic
 4. Select the `.xdelta` patch file and apply the patch.
 
 ### ⚠️ Disclaimer
-This repository **does not host or distribute any ROM files**. It only provides a patch file (`.xdelta`) intended to be applied to a legally obtained backup of the original game., emuladores ni ningún contenido protegido por derechos de autor.
-- El archivo `.xdelta` distribuido en este proyecto contiene únicamente las diferencias binarias de los textos traducidos y **no funciona por sí solo**; requiere que el usuario disponga de un volcado (*dump*) legal obtenido de su propio cartucho original.
-- **Pokémon**, **Pokémon HeartGold**, **Nintendo DS** y todos los nombres, personajes y marcas relacionadas son propiedad registrada de **Nintendo**, **Game Freak**, **Creatures Inc.** y **The Pokémon Company**. Este proyecto no está afiliado, patrocinado ni respaldado por ninguna de dichas compañías.
-- Si eres titular de derechos de autor y consideras que algún material de este repositorio vulnera tus derechos, por favor abre un *issue* o contáctame para atender y retirar el contenido de inmediato.
+This project does not host or distribute any ROM files or copyrighted material. It only provides a patch file (`.xdelta`) intended to be applied to a legally obtained backup of the original game.
